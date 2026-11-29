@@ -1,0 +1,7 @@
+C:\Users\mrrev\source\repos\241004304_SICXE\src\Project\bin\Debug\Project.exe.config
+C:\Users\mrrev\source\repos\241004304_SICXE\src\Project\bin\Debug\Project.exe
+C:\Users\mrrev\source\repos\241004304_SICXE\src\Project\bin\Debug\Project.pdb
+C:\Users\mrrev\source\repos\241004304_SICXE\src\Project\obj\Debug\Project.csproj.AssemblyReference.cache
+C:\Users\mrrev\source\repos\241004304_SICXE\src\Project\obj\Debug\Project.csproj.CoreCompileInputs.cache
+C:\Users\mrrev\source\repos\241004304_SICXE\src\Project\obj\Debug\Project.exe
+C:\Users\mrrev\source\repos\241004304_SICXE\src\Project\obj\Debug\Project.pdb
